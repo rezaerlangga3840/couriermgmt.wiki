@@ -1,4 +1,19 @@
 Sistem Informasi Kurir adalah aplikasi manajemen data kurir sederhana. Rincian kurir meliputi nomor induk kependudukan (NIK), Nama, Alamat, Nomor Telepon, dan tingkat. Tingkatan kurir terdiri dari 5 tingkat.
+
+## Instalasi
+### Aplikasi yang dibutuhkan
+* XAMPP Control Panel
+* Visual Studio Code
+* Command Prompt
+
+### Cara menjalankan aplikasi
+* Buat direktori bernama "couriermgmt" dalam folder "htdocs".
+* Letakkan semua file Laravel seperti .htaccess dan server.php serta file dan folder lainnya di dalam "couriermgmt".
+* Buka CMD dan arahkan work folder ke folder couriermgmt. Pastikan database MySQL sudah diaktifkan.
+* Buka PHPMyAdmin dan buat database bernama "couriermgmt".
+* Pada CMD, ketik "php artisan migrate".
+* Untuk menjalankan pertama kali, buka "localhost/couriermgmt" pada browser.
+
 ## Fitur
 Fitur-fitur yang ada pada aplikasi ini yaitu fitur lihat daftar kurir, membuat data kurir baru, melihat data kurir, mengedit data kurir dan menghapus data kurir.
 ### Lihat daftar kurir
@@ -41,7 +56,7 @@ Apabila sudah tidak dibutuhkan, data kurir yang sudah ada dapat dihapus. Cara me
 * Pencegahan input dengan karakter selain yang telah ditentukan sudah bisa jalan.
 * Fitur mengedit data kurir sudah berjalan normal.
 
-## Hapus data kurir
+### Hapus data kurir
 * Fitur hapus sudah dapat digunakan, data yang dihapus langsung hilang di database.
 
 ## Video demo
